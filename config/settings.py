@@ -23,9 +23,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-7+l$y9-u^kfm1tl2()c-vnz&_r^b=-9s!&f7=2f1g=o^w3*k95'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["fajhrinazgul-blog-api.vercel.app", "localhost"]
 
 
 # Application definition
